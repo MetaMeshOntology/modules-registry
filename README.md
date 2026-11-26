@@ -67,7 +67,17 @@ If you refer to the registry in your work, please cite:
 Meta Mesh Ontology – Modules Registry
 Version 1.0.0 (2025-10-25)
 MetaMeshOntology GitHub
-[https://github.com/MetaMeshOntology/modules-registry](https://github.com/MetaMeshOntology/modules-registry) 
+[https://github.com/MetaMeshOntology/modules-registry](https://github.com/MetaMeshOntology/modules-registry)
+
+For background on the MMO framework and evaluation, also cite:
+
+Blitz R, Richter M, Kerber A, Leenings R, Thun S, Opel N.
+Meta Mesh Ontology for Cross-Domain Mental Health Knowledge Integration:
+Development and Evaluation Study.
+JMIR Ment Health. 2026;13:e96311.
+https://doi.org/10.2196/96311
+
+For reproducibility, also identify the artifact release or Git commit used in your work.
 
 ## 🛠 Contributing
 
